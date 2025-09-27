@@ -1,0 +1,25 @@
+.title-mail{
+    text-align: center;
+    background-color:chartreuse;
+     font-family: sans-serif;
+     height: 100px;
+     align-items: center;
+     padding-top: 20px;
+
+}
+img{
+    max-width: 100%;
+}
+h1{
+    font-weight: 600;
+    color: aliceblue;
+}
+h2{
+    color:#10667d;
+}
+.content-mail{
+    /* background-image: url(../img/dashboard-requirement-gathering-process.jpg); */
+    font-weight: 600;
+    /* line-height: 200; */
+    font-size: 20px;
+}

@@ -1,0 +1,16 @@
+<?php
+
+namespace App\Filament\Resources\NotificationResource\Pages;
+
+use App\Filament\Resources\NotificationResource;
+use Filament\Actions;
+use Filament\Resources\Pages\CreateRecord;
+
+class CreateNotification extends CreateRecord
+{
+    public function getRedirectUrl(): string
+    {
+        return $this->getResource()::getUrl('index');
+    }
+    protected static string $resource = NotificationResource::class;
+}
